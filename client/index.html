@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>斗地主</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- 连接前 -->
+        <div id="connectScreen">
+            <h1>斗地主</h1>
+            <p>等待 3 人加入后自动开始游戏</p>
+            <button id="connectBtn" class="connect-btn">连接服务器</button>
+            <div id="statusText" class="status-text"></div>
+        </div>
+
+        <!-- 游戏中 -->
+        <div id="gameScreen" class="hidden">
+            <!-- 其他玩家信息 -->
+            <div id="otherPlayers">
+                <div id="player1" class="other-player">
+                    <div class="player-name">玩家 1</div>
+                    <div class="card-count">手牌: <span>0</span></div>
+                    <div class="last-play"></div>
+                </div>
+                <div id="player2" class="other-player">
+                    <div class="player-name">玩家 2</div>
+                    <div class="card-count">手牌: <span>0</span></div>
+                    <div class="last-play"></div>
+                </div>
+            </div>
+
+            <!-- 当前回合提示 -->
+            <div id="turnIndicator"></div>
+
+            <!-- 出牌记录区 -->
+            <div id="playArea"></div>
+
+            <!-- 我的手牌 -->
+            <div id="myHand"></div>
+
+            <!-- 操作按钮 -->
+            <div id="actions" class="hidden">
+                <button id="playBtn">出牌</button>
+                <button id="passBtn">不出</button>
+            </div>
+
+            <!-- 地主标识 -->
+            <div id="dealerBadge" class="hidden">👑 地主</div>
+        </div>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+</body>
+</html>
